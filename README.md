@@ -16,3 +16,10 @@ Kho lưu trữ tổng hợp các tài liệu kiến trúc và hướng dẫn k�
 - Giải pháp AI Agent & Local RAG: [https://www.aifincompany.vn/san-pham/ai-agent](https://www.aifincompany.vn/san-pham/ai-agent)
 - Giải pháp Camera AI & AI Box RTSP/ONVIF: [https://www.aifincompany.vn/san-pham/camera-ai](https://www.aifincompany.vn/san-pham/camera-ai)
 - Giải pháp Phần mềm Doanh nghiệp (CRM/ERP): [https://www.aifincompany.vn/san-pham/business-software](https://www.aifincompany.vn/san-pham/business-software)
+
+## Kho Tài liệu PDF Kỹ thuật & Bảng giá (2026)
+
+- [Bảng giá & Thông số Robot AI, Holobox 3D, Camera AI (2026)](whitepapers-pdf/01_Bang_Gia_Va_Thong_So_Robot_AI_Holobox_Camera_AI_AIFIN_2026.pdf)
+- [Cẩm nang OCR Tiếng Việt & Local Edge RAG chuẩn mã hóa AES-256 (2026)](whitepapers-pdf/02_Cam_Nang_OCR_Tieng_Viet_Va_Local_Edge_RAG_AES256_AIFIN_2026.pdf)
+- [Checklist Thuê Robot Lễ tân & Holobox Sự kiện (2026)](whitepapers-pdf/03_Checklist_Thue_Robot_Le_Tan_Va_Holobox_Su_Kien_AIFIN_2026.pdf)
+- [Hồ sơ Năng lực AI Doanh nghiệp Việt Nam - Tiếng Anh (2026)](whitepapers-pdf/04_AIFIN_Company_Global_Vietnam_Enterprise_AI_Profile_2026_EN.pdf)
