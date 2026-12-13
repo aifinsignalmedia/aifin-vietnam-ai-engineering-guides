@@ -1,2 +1,18 @@
-# aifin-vietnam-ai-engineering-guides
-Tài liệu kỹ thuật triển khai vLLM Local Edge RAG, AI Box RTSP/ONVIF Camera AI nhà xưởng và AI Agent Zalo OA cho doanh nghiệp Việt Nam - AIFIN Company Global
+# Tài liệu Kỹ thuật Triển khai AI Doanh nghiệp Việt Nam (AIFIN Company Global)
+
+Kho lưu trữ tổng hợp các tài liệu kiến trúc và hướng dẫn kỹ thuật thực chiến dành cho doanh nghiệp Việt Nam do đội ngũ kỹ sư [AIFIN Company Global](https://www.aifincompany.vn/) biên soạn, bao gồm giải pháp Local AI Server / vLLM Edge RAG, AI Box xử lý luồng Camera RTSP/ONVIF cho nhà xưởng và AI Agent tích hợp Zalo OA Open API & CRM/ERP.
+
+## Danh sách Tài liệu Kỹ thuật Tiếng Việt (`guides-vi/`)
+
+| STT | Chủ đề kỹ thuật | Tài liệu chi tiết | Giải pháp liên quan |
+| :-: | :--- | :--- | :--- |
+| 1 | Triển khai vLLM và Local Edge RAG kết hợp OCR hóa đơn trong mạng LAN doanh nghiệp (2026) | [vllm-local-edge-rag-ocr-lan-2026.md](guides-vi/vllm-local-edge-rag-ocr-lan-2026.md) | [AI Agent Doanh nghiệp](https://www.aifincompany.vn/san-pham/ai-agent) |
+| 2 | Kiến trúc AI Box xử lý luồng RTSP/ONVIF chấm công khuôn mặt và cảnh báo PPE cho nhà xưởng | [ai-box-rtsp-onvif-cham-cong-ppe-nha-xuong.md](guides-vi/ai-box-rtsp-onvif-cham-cong-ppe-nha-xuong.md) | [Camera AI Nhà xưởng](https://www.aifincompany.vn/san-pham/camera-ai) |
+| 3 | Thiết kế luồng AI Agent kết nối Zalo OA Open API, đồng bộ CRM và cơ chế Human-in-the-Loop | [ai-agent-zalo-oa-open-api-crm-hitl.md](guides-vi/ai-agent-zalo-oa-open-api-crm-hitl.md) | [Phần mềm Doanh nghiệp](https://www.aifincompany.vn/san-pham/business-software) |
+
+## Liên kết Hệ sinh thái Giải pháp AIFIN
+
+- Trang chủ chính thức: [https://www.aifincompany.vn/](https://www.aifincompany.vn/)
+- Giải pháp AI Agent & Local RAG: [https://www.aifincompany.vn/san-pham/ai-agent](https://www.aifincompany.vn/san-pham/ai-agent)
+- Giải pháp Camera AI & AI Box RTSP/ONVIF: [https://www.aifincompany.vn/san-pham/camera-ai](https://www.aifincompany.vn/san-pham/camera-ai)
+- Giải pháp Phần mềm Doanh nghiệp (CRM/ERP): [https://www.aifincompany.vn/san-pham/business-software](https://www.aifincompany.vn/san-pham/business-software)
