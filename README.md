@@ -29,6 +29,5 @@ Kho lưu trữ tổng hợp các tài liệu kiến trúc và hướng dẫn k�
 - Mã số thuế: 0319631994
 - Hotline / Zalo: 0769 323 188
 - Email: Support@aifincompany.vn
-- Trụ sở ĐKKD: 51-53 Võ Văn Tần, P. Xuân Hòa, TP.HCM
-- Showroom: 200-200A Đường Gò Dầu, P. Tân Sơn Nhì, TP.HCM
+- Trụ sở chính / Địa chỉ đăng ký & Showroom TP.HCM: 200A Đường Gò Dầu, P. Tân Sơn Nhì, TP.HCM
 - VPĐD Thái Nguyên: Số 1A Phan Bội Châu, TP. Thái Nguyên
