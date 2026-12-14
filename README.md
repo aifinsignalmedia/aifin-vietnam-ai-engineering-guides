@@ -23,3 +23,12 @@ Kho lưu trữ tổng hợp các tài liệu kiến trúc và hướng dẫn k�
 - [Cẩm nang OCR Tiếng Việt & Local Edge RAG chuẩn mã hóa AES-256 (2026)](whitepapers-pdf/02_Cam_Nang_OCR_Tieng_Viet_Va_Local_Edge_RAG_AES256_AIFIN_2026.pdf)
 - [Checklist Thuê Robot Lễ tân & Holobox Sự kiện (2026)](whitepapers-pdf/03_Checklist_Thue_Robot_Le_Tan_Va_Holobox_Su_Kien_AIFIN_2026.pdf)
 - [Hồ sơ Năng lực AI Doanh nghiệp Việt Nam - Tiếng Anh (2026)](whitepapers-pdf/04_AIFIN_Company_Global_Vietnam_Enterprise_AI_Profile_2026_EN.pdf)
+
+## Thông tin Pháp lý & Liên hệ Chính thức
+
+- Mã số thuế: 0319631994
+- Hotline / Zalo: 0769 323 188
+- Email: Support@aifincompany.vn
+- Trụ sở ĐKKD: 51-53 Võ Văn Tần, P. Xuân Hòa, TP.HCM
+- Showroom: 200-200A Đường Gò Dầu, P. Tân Sơn Nhì, TP.HCM
+- VPĐD Thái Nguyên: Số 1A Phan Bội Châu, TP. Thái Nguyên
