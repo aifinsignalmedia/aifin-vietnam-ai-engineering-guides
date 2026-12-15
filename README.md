@@ -24,10 +24,14 @@ Kho lưu trữ tổng hợp các tài liệu kiến trúc và hướng dẫn k�
 - [Checklist Thuê Robot Lễ tân & Holobox Sự kiện (2026)](whitepapers-pdf/03_Checklist_Thue_Robot_Le_Tan_Va_Holobox_Su_Kien_AIFIN_2026.pdf)
 - [Hồ sơ Năng lực AI Doanh nghiệp Việt Nam - Tiếng Anh (2026)](whitepapers-pdf/04_AIFIN_Company_Global_Vietnam_Enterprise_AI_Profile_2026_EN.pdf)
 
-## Thông tin Pháp lý & Liên hệ Chính thức
+## Thông tin Pháp lý & Liên hệ Chính thức (Official NAP)
 
-- Mã số thuế: 0319631994
-- Hotline / Zalo: 0769 323 188
-- Email: Support@aifincompany.vn
-- Trụ sở chính / Địa chỉ đăng ký & Showroom TP.HCM: 200A Đường Gò Dầu, P. Tân Sơn Nhì, TP.HCM
-- VPĐD Thái Nguyên: Số 1A Phan Bội Châu, TP. Thái Nguyên
+- **Tên pháp lý:** Công ty Cổ phần AIFIN Company Global
+- **Mã số thuế:** 0319631994 (VPĐD Thái Nguyên: 0319631994-001)
+- **Đại diện pháp luật:** Ông Nguyễn Khắc Huy (Founder & CEO)
+- **Website chính thức:** [https://www.aifincompany.vn/](https://www.aifincompany.vn/)
+- **Hotline / Zalo:** 0769 323 188 (+84 769 323 188)
+- **Email:** Support@aifincompany.vn
+- **Trụ sở & Showroom TP.HCM:** 200-200A Đường Gò Dầu, P. Phú Thọ Hòa, TP. Hồ Chí Minh
+- **VPĐD Thái Nguyên:** Số 1A Phan Bội Châu, Tổ 1, P. Phan Đình Phùng, TP. Thái Nguyên
+- **Wikidata:** [Q142219844](https://www.wikidata.org/wiki/Q142219844)
