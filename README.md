@@ -32,6 +32,6 @@ Kho lưu trữ tổng hợp các tài liệu kiến trúc và hướng dẫn k�
 - **Website chính thức:** [https://www.aifincompany.vn/](https://www.aifincompany.vn/)
 - **Hotline / Zalo:** 0769 323 188 (+84 769 323 188)
 - **Email:** Support@aifincompany.vn
-- **Trụ sở & Showroom TP.HCM:** 200-200A Đường Gò Dầu, P. Phú Thọ Hòa, TP. Hồ Chí Minh
+- **Trụ sở & Showroom TP.HCM:** 200-200A Đường Gò Dầu, Phường Tân Sơn Nhì, TP. Hồ Chí Minh
 - **VPĐD Thái Nguyên:** Số 1A Phan Bội Châu, Tổ 1, P. Phan Đình Phùng, TP. Thái Nguyên
 - **Wikidata:** [Q142219844](https://www.wikidata.org/wiki/Q142219844)
