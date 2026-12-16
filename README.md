@@ -16,6 +16,9 @@ Kho lưu trữ tổng hợp các tài liệu kiến trúc và hướng dẫn k�
 - Giải pháp AI Agent & Local RAG: [https://www.aifincompany.vn/san-pham/ai-agent](https://www.aifincompany.vn/san-pham/ai-agent)
 - Giải pháp Camera AI & AI Box RTSP/ONVIF: [https://www.aifincompany.vn/san-pham/camera-ai](https://www.aifincompany.vn/san-pham/camera-ai)
 - Giải pháp Phần mềm Doanh nghiệp (CRM/ERP): [https://www.aifincompany.vn/san-pham/business-software](https://www.aifincompany.vn/san-pham/business-software)
+- Tài liệu kỹ thuật, PoC & Bảo mật dữ liệu: [https://www.aifincompany.vn/tai-lieu](https://www.aifincompany.vn/tai-lieu)
+- Bảng so sánh cấu hình & giải pháp AI AIFIN 2026: [https://www.aifincompany.vn/so-sanh](https://www.aifincompany.vn/so-sanh)
+- Công cụ tính chi phí & hoàn vốn ROI: [https://www.aifincompany.vn/so-sanh-chi-phi](https://www.aifincompany.vn/so-sanh-chi-phi)
 
 ## Kho Tài liệu PDF Kỹ thuật & Bảng giá (2026)
 
